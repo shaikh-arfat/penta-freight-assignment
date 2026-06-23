@@ -1,10 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home";
-import Industries from "./pages/Industries";
-import Pentakuhl from "./pages/Pentakuhl";
-import PalletShippers from "./pages/PalletShippers";
-import ParcelShippers from "./pages/ParcelShippers";
+import Home from "./Pages/Home";
+import Industries from "./Pages/Industries";
+import Pentakuhl from "./Pages/Pentakuhl";
+import PalletShippers from "./Pages/PalletShippers";
+import ParcelShippers from "./Pages/ParcelShippers";
 
 function App() {
 
