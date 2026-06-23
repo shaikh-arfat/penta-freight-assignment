@@ -1,16 +1,128 @@
-# React + Vite
+# Penta Freight Frontend Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Demo
 
-Currently, two official plugins are available:
+**Vercel Deployment:**
+https://penta-freight-assignment-1vp7.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project is a frontend recreation of selected pages from the Penta Freight website as part of the frontend assignment.
 
-## Expanding the ESLint configuration
+The project was built using modern React development practices with a focus on responsive layouts, reusable components, and clean folder organization.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Pages Implemented
+
+* Home Page
+* Industries Page
+* PentaKUHL Page
+* Parcel Shippers Page
+* Pallet Shippers Page
+
+---
+
+## Tech Stack
+
+* React.js
+* Vite
+* React Router DOM
+* Bootstrap 5
+* CSS3
+* React Icons
+
+---
+
+## Features
+
+* Responsive Navigation Bar
+* Video Hero Section
+* About Section
+* Services Section
+* Awards & Accolades Section
+* Global Footprint Section
+* Industries Showcase
+* Interactive PentaKUHL Dropdown
+* Loading Screen before Product Pages
+* Responsive Footer
+* Mobile Navigation Menu
+
+---
+
+## Folder Structure
+
+src/
+
+* assets/
+* components/
+* Pages/
+* Styles/
+* App.jsx
+* main.jsx
+
+---
+
+## Approach
+
+The application was developed using a component-based architecture to keep the project modular and reusable.
+
+Each major section of the website was separated into independent React components.
+
+React Router DOM was used to implement navigation between pages.
+
+CSS was organized into separate files for each component to improve maintainability.
+
+The layout has been made responsive for desktop, tablet, and mobile devices.
+
+---
+
+## Performance Optimizations
+
+* Reusable React Components
+* Optimized Image Imports
+* Vite Fast Build Tool
+* Lazy UI Structure
+* Clean Component Organization
+
+---
+
+## Improvements Implemented
+
+* Added responsive navigation menu
+* Improved footer layout
+* Added loading screen for PentaKUHL pages
+* Added hover effects and animations
+* Better responsive behavior across screen sizes
+
+---
+
+## Known Limitations
+
+* Some animations are simplified compared to the original website.
+* Certain images and assets were recreated using available resources.
+
+---
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## Build
+
+```bash
+npm run build
+```
+
+---
+
+## Author
+
+Arfat Shaikh
