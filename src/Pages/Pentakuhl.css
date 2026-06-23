@@ -1,0 +1,94 @@
+.penta-hero{
+    height:70vh;
+    background:#00334d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.penta-overlay{
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.pentakuhl-logo{
+    width:180px;
+    margin-bottom:30px;
+}
+
+.penta-overlay h1{
+    font-size:58px;
+    margin-bottom:20px;
+}
+
+.penta-overlay p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.pentakuhl-grid{
+    padding:90px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.pentakuhl-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.pentakuhl-card:hover{
+    transform:translateY(-8px);
+}
+
+.pentakuhl-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.pentakuhl-card h3{
+    padding:20px 20px 10px;
+}
+
+.pentakuhl-card p{
+    padding:0 20px 25px;
+    color:#666;
+    line-height:1.7;
+}
+
+.pentakuhl-about{
+    padding:90px 8%;
+    text-align:center;
+    background:#f7f7f7;
+}
+
+.pentakuhl-about h2{
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+.pentakuhl-about p{
+    max-width:850px;
+    margin:auto;
+    color:#666;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+.penta-overlay h1{
+font-size:38px;
+}
+
+.pentakuhl-logo{
+width:130px;
+}
+
+}

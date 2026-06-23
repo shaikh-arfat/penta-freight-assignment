@@ -1,0 +1,158 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,.75),
+    rgba(0,0,0,.45),
+    rgba(0,0,0,.35)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1300px;
+  height: 100%;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 0 8%;
+  color: white;
+}
+
+.hero-tag{
+  color:#f58220;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:3px;
+  margin-bottom:20px;
+}
+
+.hero-content h1{
+  font-size:72px;
+  line-height:1.1;
+  font-weight:700;
+  max-width:700px;
+  margin-bottom:25px;
+}
+
+.hero-content p{
+  max-width:650px;
+  font-size:20px;
+  line-height:1.8;
+  color:#f5f5f5;
+  margin-bottom:40px;
+}
+
+.hero-content button{
+  background:#f58220;
+  color:white;
+  border:none;
+  padding:18px 42px;
+  font-size:17px;
+  font-weight:600;
+  border-radius:4px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.hero-content button:hover{
+  background:#d86b18;
+  transform:translateY(-2px);
+}
+
+.scroll-indicator{
+  position:absolute;
+  left:50%;
+  bottom:35px;
+  transform:translateX(-50%);
+  z-index:2;
+}
+
+.scroll-indicator span{
+  display:block;
+  width:2px;
+  height:60px;
+  background:white;
+  animation:scrollMove 1.6s infinite;
+}
+
+@keyframes scrollMove{
+
+0%{
+transform:scaleY(.3);
+opacity:.3;
+}
+
+50%{
+transform:scaleY(1);
+opacity:1;
+}
+
+100%{
+transform:scaleY(.3);
+opacity:.3;
+}
+
+}
+
+@media(max-width:992px){
+
+.hero-content{
+align-items:center;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:48px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+height:90vh;
+}
+
+.hero-content h1{
+font-size:36px;
+}
+
+.hero-content p{
+font-size:16px;
+}
+
+.hero-content button{
+padding:15px 30px;
+}
+
+.scroll-indicator{
+display:none;
+}
+
+}

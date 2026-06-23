@@ -1,0 +1,185 @@
+.global-footprint{
+    background:#3d434b;
+    position:relative;
+    padding:90px 0;
+    overflow:hidden;
+}
+
+/* Decorative background */
+
+.global-footprint::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+radial-gradient(circle at center,
+rgba(255,255,255,.04),
+transparent 70%);
+
+pointer-events:none;
+
+}
+
+/* Left Logo */
+
+.global-logo{
+
+position:absolute;
+
+left:0;
+
+top:50%;
+
+transform:translateY(-50%);
+
+width:70px;
+
+overflow:hidden;
+
+}
+
+.global-logo img{
+
+width:100%;
+
+display:block;
+
+}
+
+/* Container */
+
+.global-container{
+
+width:90%;
+
+max-width:1400px;
+
+margin:auto;
+
+text-align:center;
+
+position:relative;
+
+z-index:2;
+
+}
+
+.global-container h2{
+
+color:white;
+
+font-size:48px;
+
+margin-bottom:60px;
+
+font-weight:700;
+
+}
+
+.global-container h2 span{
+
+color:#f58220;
+
+}
+
+/* Map */
+
+.map-wrapper{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.world-map{
+
+width:100%;
+
+max-width:1150px;
+
+height:auto;
+
+display:block;
+
+transition:.4s;
+
+}
+
+.world-map:hover{
+
+transform:scale(1.01);
+
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+.global-container h2{
+
+font-size:38px;
+
+}
+
+.global-logo{
+
+display:none;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.global-footprint{
+
+padding:70px 0;
+
+}
+
+.global-container h2{
+
+font-size:30px;
+
+margin-bottom:35px;
+
+}
+
+.world-map{
+
+width:100%;
+
+}
+
+}
+
+@keyframes floatMap{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+.world-map{
+
+animation:floatMap 6s ease-in-out infinite;
+
+}

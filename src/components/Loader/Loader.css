@@ -1,0 +1,43 @@
+.loader-screen{
+    position:fixed;
+    inset:0;
+    background:#ffffff;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.spinner{
+    width:75px;
+    height:75px;
+    border:8px solid #eee;
+    border-top:8px solid #f58220;
+    border-radius:50%;
+    animation:spin .8s linear infinite;
+    margin-bottom:30px;
+}
+
+.loader-screen h2{
+    font-size:28px;
+    color:#333;
+    margin-bottom:10px;
+}
+
+.loader-screen p{
+    color:#888;
+    font-size:18px;
+}
+
+@keyframes spin{
+
+0%{
+transform:rotate(0);
+}
+
+100%{
+transform:rotate(360deg);
+}
+
+}

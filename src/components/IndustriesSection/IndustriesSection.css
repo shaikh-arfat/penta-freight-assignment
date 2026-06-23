@@ -1,0 +1,45 @@
+.industries-section{
+padding:90px 8%;
+background:#fff;
+text-align:center;
+}
+
+.industries-section h5{
+color:#f58220;
+margin-bottom:10px;
+}
+
+.industries-section h2{
+font-size:40px;
+margin-bottom:50px;
+}
+
+.industry-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.industry-card{
+padding:50px;
+border:1px solid #eee;
+transition:.3s;
+cursor:pointer;
+background:white;
+}
+
+.industry-card:hover{
+background:#f58220;
+color:white;
+transform:translateY(-5px);
+}
+
+@media(max-width:900px){
+
+.industry-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
